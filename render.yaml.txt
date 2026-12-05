@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: mi-huertita-feliz
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+    disk:
+      name: data
+      mountPath: /var/data/mi-huertita-feliz
+      sizeGB: 1
