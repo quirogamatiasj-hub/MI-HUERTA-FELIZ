@@ -1,0 +1,86 @@
+/* ======================================================================
+   Animaciones de Mi Huertita Feliz
+   1. Portada: entra al cargar.
+   2. Resto de la página: entra al desplazarse (ver src/motion.tsx).
+   3. Detalles: botones, tarjetas, preguntas y botón de WhatsApp.
+   «Reducir movimiento» desactiva todas las animaciones.
+   ====================================================================== */
+
+/* ---------- 1. Portada ---------- */
+.garden-hero h1 { animation: none; }
+.hero-signature { animation: arrive .7s cubic-bezier(.16,1,.3,1) both; }
+.hero-signature svg { animation: sprout-in .95s .12s cubic-bezier(.34,1.56,.64,1) both; }
+.hero-word { display: inline-block; overflow: hidden; vertical-align: top; padding: .05em .06em .17em; margin: -.05em -.06em -.17em; }
+.hero-word > span { position: relative; display: inline-block; animation: word-rise 1s cubic-bezier(.16,1,.3,1) both; animation-delay: calc(.18s + var(--w, 0) * .07s); }
+.hero-underline { position: absolute; left: 0; bottom: .035em; width: 100%; height: .17em; color: #c78d63; pointer-events: none; }
+.hero-underline path { fill: none; stroke: currentColor; stroke-width: 2.7; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw-line 1s .95s cubic-bezier(.65,0,.35,1) forwards; }
+.hero-parallax .hero-landscape img { object-position: center 40%; }
+.hero-description { animation: arrive .9s .55s cubic-bezier(.16,1,.3,1) both; }
+.hero-actions { animation: arrive .9s .7s cubic-bezier(.16,1,.3,1) both; }
+
+@keyframes word-rise { from { transform: translateY(125%); } }
+@keyframes draw-line { to { stroke-dashoffset: 0; } }
+@keyframes sprout-in { from { opacity: 0; transform: rotate(-48deg) scale(.2); } }
+
+/* ---------- 2. Entrada al desplazarse ---------- */
+html.motion-armed [data-motion]:not(.is-in):not(.is-settled),
+html.motion-armed [data-motion-group]:not(.is-in):not(.is-settled) > * { opacity: 0; }
+
+[data-motion].is-in,
+[data-motion-group].is-in > * {
+  animation: motion-rise .95s cubic-bezier(.16,1,.3,1) backwards;
+  animation-delay: calc(var(--motion-order, 0) * var(--motion-stagger, 80ms) + var(--motion-delay, 0ms));
+}
+[data-motion="clip"].is-in,
+[data-motion-group="clip"].is-in > * { animation-name: motion-clip; }
+[data-motion="book"].is-in { animation-name: motion-book; }
+[data-motion="fade"].is-in { animation-name: motion-fade; }
+
+[data-motion].is-in .label-line,
+[data-motion-group].is-in .label-line { transform-origin: left center; animation: line-grow .9s .3s cubic-bezier(.16,1,.3,1) backwards; }
+[data-motion-group].is-in .learn-benefits svg { animation: pop-in .6s cubic-bezier(.34,1.56,.64,1) backwards; animation-delay: calc(420ms + var(--n, 0) * 110ms); }
+
+@keyframes motion-rise { from { opacity: 0; transform: translate3d(0, 30px, 0); } }
+@keyframes motion-clip { from { opacity: 0; clip-path: inset(14% 0 0 0 round var(--motion-radius, 10px)); transform: scale(1.045); } to { opacity: 1; clip-path: inset(0 0 0 0 round var(--motion-radius, 10px)); transform: none; } }
+@keyframes motion-book { from { opacity: 0; transform: translateY(36px) rotate(-15deg); } }
+@keyframes motion-fade { from { opacity: 0; } }
+@keyframes line-grow { from { transform: scaleX(0); } }
+@keyframes pop-in { from { opacity: 0; transform: scale(.2); } }
+
+/* ---------- 3. Detalles ---------- */
+.garden-header { transition: box-shadow .35s ease, background .35s ease; }
+.garden-header.is-scrolled { box-shadow: 0 14px 30px -26px rgb(18 33 26 / .6); }
+
+.garden-btn svg { transition: transform .35s cubic-bezier(.16,1,.3,1); }
+.garden-btn:hover:not(:disabled) > svg:last-child:not(:first-child) { transform: translateX(3px); }
+.garden-btn:hover:not(:disabled) > svg:first-child:not(:last-child) { transform: scale(1.1); }
+.garden-btn:hover:not(:disabled) > .community-icon { transform: scale(1.12) rotate(-8deg); }
+.garden-btn:active:not(:disabled) { transform: translateY(0) scale(.985); }
+.garden-btn.primary, .garden-btn.light { position: relative; overflow: hidden; }
+.garden-btn.primary::after, .garden-btn.light::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 34%, rgb(255 255 255 / .2) 50%, transparent 66%); transform: translateX(-130%); pointer-events: none; }
+.garden-btn.primary:hover:not(:disabled)::after,
+.garden-btn.light:hover:not(:disabled)::after { animation: sheen .95s cubic-bezier(.2,.7,.2,1); }
+@keyframes sheen { to { transform: translateX(130%); } }
+
+.crop-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgb(18 33 26 / .22)); opacity: 0; transition: opacity .35s; pointer-events: none; }
+.crop-card:hover .crop-image::after, .crop-card:focus-visible .crop-image::after { opacity: 1; }
+
+.guide-book { transition: transform .6s cubic-bezier(.16,1,.3,1), box-shadow .6s; }
+.guide-figure:hover .guide-book { transform: rotate(-1.5deg) translateY(-7px); box-shadow: 18px 28px 40px #273b2740; }
+
+.whatsapp-float::after { content: ""; position: absolute; inset: 0; border: 2px solid rgb(255 255 255 / .8); border-radius: inherit; opacity: 0; pointer-events: none; animation: wa-pulse 3.8s cubic-bezier(.2,.6,.3,1) infinite; }
+@keyframes wa-pulse { 0% { opacity: .65; transform: scale(1); } 42%, 100% { opacity: 0; transform: scale(1.34); } }
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(-6px); } }
+
+/* Inclinación con el puntero: solo en dispositivos con ratón */
+@media (hover: hover) and (pointer: fine) {
+  .tilt { transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--lift, 0px)); transition: transform .3s ease-out; }
+  .tilt.is-tilting { transition-duration: .07s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-underline path { animation: none; stroke-dashoffset: 0; }
+  .tilt, .tip-card { transform: none !important; }
+  .ribbon-track { animation: none; }
+}

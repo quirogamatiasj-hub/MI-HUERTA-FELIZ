@@ -1,0 +1,166 @@
+{
+  "title": "¡Cultiva tus propios alimentos desde casa!",
+  "subtitle": "Aprende a crear tu primera huerta orgánica, incluso si nunca has cultivado una planta.",
+  "collectionIntro": "Conoce cada planta, descubre sus cuidados y elige cuál sembrar primero.",
+  "tipsIntro": "Pequeños gestos que suman: observa con calma, prueba con pocas plantas y aprende de lo que ves.",
+  "guideDescription": "Mi Primera Huerta Orgánica es la guía digital que recomendamos a quienes quieren empezar a cultivar en casa. En la página oficial de Hotmart puedes consultar su contenido y decidir si es para ti.",
+  "contactEmail": "hola@mihuertitafeliz.com",
+  "links": {
+    "hotmart": "https://go.hotmart.com/X108807664R",
+    "whatsapp": "https://chat.whatsapp.com/H1KUDQG3IrLIhgInrTy1QO?s=cl&p=a&iam=2",
+    "instagram": "https://www.instagram.com/",
+    "tiktok": "https://www.tiktok.com/",
+    "facebook": "https://www.facebook.com/"
+  },
+  "crops": [
+    {
+      "id": "tomate-cherry",
+      "name": "Tomate cherry",
+      "category": "Hortalizas",
+      "image": "/images/tomates.webp",
+      "summary": "Pequeños tomates que puedes cultivar en un rincón soleado de tu balcón.",
+      "light": "Sol directo, unas 6 a 8 horas al día.",
+      "water": "Riega el sustrato cuando la superficie empiece a secarse, sin encharcar.",
+      "pot": "Una planta por maceta. Para una variedad compacta, empieza con unos 20 litros y buen drenaje.",
+      "steps": [
+        "Elige un plantín de una variedad compacta y espera a que pase el riesgo de heladas.",
+        "Trasplántalo a una maceta con sustrato para huerto. Coloca un tutor y sujeta el tallo sin apretarlo.",
+        "Comprueba la humedad con el dedo antes de regar. Recoge los frutos cuando alcancen el color propio de la variedad y se desprendan con facilidad."
+      ],
+      "tip": "Gira la maceta si la planta se inclina hacia la luz y revisa que el tutor siga sujetando las nuevas ramas."
+    },
+    {
+      "id": "lechuga",
+      "name": "Lechuga en maceta",
+      "category": "Hortalizas",
+      "image": "/images/lechuga.webp",
+      "summary": "Hojas frescas para tu mesa, incluso si solo tienes una pequeña jardinera.",
+      "light": "Un lugar luminoso, con sol suave por la mañana.",
+      "water": "Mantén el sustrato ligeramente húmedo. En días cálidos, revísalo con más frecuencia.",
+      "pot": "Una jardinera con al menos 20 cm de profundidad y orificios en la base.",
+      "steps": [
+        "Busca una variedad de hoja suelta adaptada a tu estación y prepara una jardinera con sustrato ligero.",
+        "Siembra siguiendo la profundidad y la separación del sobre. Si usas plantines, deja la base de las hojas por encima del sustrato.",
+        "Riega con suavidad. Cuando la planta tenga varias hojas desarrolladas, corta algunas de las exteriores y conserva el centro."
+      ],
+      "tip": "Si el verano es muy caluroso, prueba un rincón con sombra por la tarde. El exceso de calor puede favorecer la floración temprana."
+    },
+    {
+      "id": "albahaca",
+      "name": "Albahaca aromática",
+      "category": "Aromáticas",
+      "image": "/images/albahaca.webp",
+      "summary": "Una aromática cercana a tu cocina para empezar a cultivar hoja a hoja.",
+      "light": "Luz abundante y varias horas de sol suave.",
+      "water": "Riega a la base al notar seca la capa superior y vacía el agua sobrante del plato.",
+      "pot": "Una maceta de unos 20 cm de diámetro con drenaje, en un sitio resguardado del frío.",
+      "steps": [
+        "Elige un plantín sano y una maceta limpia. Llénala con sustrato que retenga algo de humedad sin compactarse.",
+        "Trasplanta sin enterrar las hojas. Acostumbra la planta al sol poco a poco durante los primeros días.",
+        "Corta las puntas por encima de un par de hojas, con tijeras limpias. Deja suficientes hojas para que la planta siga creciendo."
+      ],
+      "tip": "Colócala donde pases a menudo: ver sus hojas a diario te ayudará a reconocer cuándo necesita atención."
+    }
+  ],
+  "tips": [
+    {
+      "id": "revisar-la-tierra-antes-de-regar",
+      "title": "Revisa la tierra antes de regar",
+      "topic": "Riego",
+      "body": "Hundir el dedo unos dos centímetros en la tierra es una forma sencilla de saber si una maceta necesita agua.\nSi la sientes húmeda, puedes esperar. Si está seca, riega despacio hasta que el agua salga por los orificios de drenaje y vacía el plato unos minutos después.",
+      "image": "/images/regar.webp"
+    },
+    {
+      "id": "girar-las-macetas",
+      "title": "Gira las macetas un cuarto de vuelta",
+      "topic": "Luz y clima",
+      "body": "Las plantas tienden a crecer inclinadas hacia donde reciben luz.\nAl girar cada maceta un cuarto de vuelta por semana, sus distintos lados reciben luz de forma más parecida. Aprovecha ese momento para mirar el reverso de las hojas y el estado de la tierra.",
+      "image": ""
+    },
+    {
+      "id": "empezar-con-pocas-macetas",
+      "title": "Empieza con dos o tres macetas",
+      "topic": "Siembra",
+      "body": "Es tentador sembrar muchas variedades a la vez. Con dos o tres macetas ya tienes material para observar cuánta luz reciben, con qué frecuencia piden agua y cómo cambian semana a semana.\nCuando conozcas mejor esas plantas, suma una variedad nueva a tu huertita.",
+      "image": "/images/sembrar.webp"
+    },
+    {
+      "id": "mirar-el-reverso-de-las-hojas",
+      "title": "Mira el reverso de las hojas una vez por semana",
+      "topic": "Cuidados",
+      "body": "Muchos insectos se esconden en el reverso de las hojas. Da la vuelta a algunas cada semana y fíjate en manchas, telarañas o puntitos que antes no estaban.\nDetectar un problema a tiempo facilita actuar antes de que se extienda a otras macetas.",
+      "image": "/images/hojas.webp"
+    },
+    {
+      "id": "cortar-las-hojas-de-afuera",
+      "title": "Corta primero las hojas de afuera",
+      "topic": "Cosecha",
+      "body": "En lechugas de hoja suelta y acelgas, las hojas exteriores son las más viejas. Cótalas primero y deja el centro intacto.\nAsí la planta sigue sacando hojas nuevas durante más tiempo y aprovechas cada cosecha.",
+      "image": "/images/cosecha-hojas.webp"
+    },
+    {
+      "id": "rascar-la-superficie",
+      "title": "Rasca la superficie si se forma costra",
+      "topic": "Suelo y sustrato",
+      "body": "Cuando la tierra de una maceta se seca, a veces forma una costra dura y el agua resbala en lugar de entrar.\nCon un tenedor o una varita pequeña, rasca la capa superficial con cuidado, sin tocar las raíces, y riega despacio después.",
+      "image": "/images/tierra.webp"
+    },
+    {
+      "id": "acostumbrar-al-sol",
+      "title": "Acostumbra las plantas al sol poco a poco",
+      "topic": "Luz y clima",
+      "body": "Si vas a pasar una planta de un sitio sombreado a uno muy soleado, no lo hagas de golpe: las hojas pueden quemarse.\nDale una o dos horas de sol suave al día durante una semana y aumenta el tiempo de forma gradual.",
+      "image": "/images/ventana.webp"
+    }
+  ],
+  "legal": {
+    "privacy": {
+      "title": "Aviso de privacidad",
+      "intro": "En Mi Huertita Feliz tratamos la información de forma mínima y transparente. Aquí explicamos qué sucede cuando visitas esta página.",
+      "sections": [
+        { "heading": "Quién es el responsable", "body": "El responsable de esta página es quien la publica bajo el nombre Mi Huertita Feliz. Puedes escribir a {email} para cualquier consulta sobre privacidad." },
+        { "heading": "Datos que no solicitamos", "body": "Esta página no es una tienda en línea: no hay formularios de compra ni campos para introducir datos bancarios. No procesamos pagos ni guardamos información financiera." },
+        { "heading": "Compra de la guía en Hotmart", "body": "Los botones de compra dirigen a la página oficial del producto en Hotmart. Los datos que facilites al comprar se rigen por el aviso de privacidad de Hotmart, no por este sitio." },
+        { "heading": "Conteo anónimo de visitas", "body": "Para saber cuántas personas llegan a la página y cuánto tiempo permanecen, el navegador envía un aviso anónimo mientras la pestaña está visible.\nSolo se guarda un recuento, el tiempo de visita, el tipo de web de origen (por ejemplo, una red social o acceso directo) y el tipo de dispositivo. No guardamos tu dirección IP, tu nombre, tu ubicación ni ningún dato que permita identificarte. Si tu navegador activa la señal «No rastrear», no se envía ningún aviso." },
+        { "heading": "Datos técnicos de la conexión", "body": "Como en cualquier sitio web, el proveedor de alojamiento puede registrar datos técnicos de la conexión (como la dirección IP) durante un tiempo limitado y solo para garantizar el funcionamiento y la seguridad del servicio." },
+        { "heading": "Cookies y almacenamiento", "body": "Para visitar la página no se usan cookies ni se guarda información en tu dispositivo. La única cookie es la de sesión necesaria para que el propietario acceda al panel de edición. Puedes ver el detalle en la Política de cookies." },
+        { "heading": "Enlaces a otras webs", "body": "Los enlaces a Hotmart y a las redes sociales llevan a plataformas externas con sus propias políticas. Te recomendamos revisarlas antes de compartir información en ellas." },
+        { "heading": "Tus derechos", "body": "Según la legislación que te sea aplicable, puedes tener derecho a acceder, rectificar, suprimir u oponerte al tratamiento de tus datos personales.\nComo en esta página no guardamos datos personales, no hay datos tuyos que consultar. Si aun así lo necesitas, escribe a {email}." },
+        { "heading": "Cambios en este aviso", "body": "Si esta página incorpora formularios u otras funciones que traten datos personales, este aviso se actualizará para explicarlo." }
+      ]
+    },
+    "cookies": {
+      "title": "Política de cookies",
+      "intro": "Esta página procura funcionar sin cookies. Te explicamos cuáles se utilizan, cuándo y para qué.",
+      "sections": [
+        { "heading": "Cookies para los visitantes", "body": "Ninguna. Al navegar por Mi Huertita Feliz no se instalan cookies publicitarias, de seguimiento ni de perfiles, y no se guarda información en el almacenamiento de tu navegador." },
+        { "heading": "Cookie de sesión del panel de edición", "body": "Solo si eres el propietario y accedes con tu contraseña se crea una cookie técnica estrictamente necesaria para mantener la sesión abierta.\nNo contiene tu contraseña, caduca a las dos horas y se elimina al cerrar sesión. Puedes borrarla en cualquier momento desde la configuración de tu navegador." },
+        { "heading": "Tiempo de visita sin cookies", "body": "El tiempo de visita se calcula con un identificador aleatorio que solo existe en la memoria de la pestaña abierta. Al cerrarla desaparece y no deja ningún rastro en tu dispositivo." },
+        { "heading": "Borrador del panel de edición", "body": "Si utilizas el panel de edición, tu borrador se guarda en el almacenamiento local del navegador para que no pierdas el trabajo. Puedes eliminarlo con «Descartar borrador» o limpiando los datos del navegador." },
+        { "heading": "Cookies de otros sitios", "body": "Hotmart y las redes sociales pueden utilizar sus propias cookies cuando visitas sus páginas. Consulta sus políticas para conocer más." }
+      ]
+    },
+    "terms": {
+      "title": "Términos de uso",
+      "intro": "Al usar esta página aceptas estas condiciones. Están redactadas para que sepas qué puedes esperar de Mi Huertita Feliz.",
+      "sections": [
+        { "heading": "Carácter del contenido", "body": "La información es divulgativa y educativa. No constituye asesoría agrícola profesional ni garantiza resultados: cada huerta depende del clima, la luz, el riego y los cuidados que reciba." },
+        { "heading": "Producto de terceros", "body": "La guía «Mi Primera Huerta Orgánica» se comercializa en Hotmart y no somos sus creadores. El contenido, el precio y las condiciones definitivos son los que aparecen en la página oficial del producto." },
+        { "heading": "Uso permitido", "body": "Puedes usar los contenidos para tu huerta personal. No está permitido reproducirlos o distribuirlos con fines comerciales sin autorización." },
+        { "heading": "Enlaces externos", "body": "No controlamos el contenido ni la disponibilidad de otros sitios web y no nos hacemos responsables del uso que se haga de ellos." },
+        { "heading": "Propiedad intelectual", "body": "Las marcas y nombres comerciales mencionados pertenecen a sus respectivos titulares." },
+        { "heading": "Contacto", "body": "Para cualquier consulta puedes escribir a {email}." }
+      ]
+    },
+    "affiliation": {
+      "title": "Divulgación de afiliación",
+      "intro": "Queremos que sepas cómo se financia esta página antes de tomar cualquier decisión.",
+      "sections": [
+        { "heading": "Enlaces de afiliado", "body": "Algunos enlaces de esta página son enlaces de afiliado. Si realizas una compra a través de ellos, podemos recibir una comisión sin costo adicional para ti.\nEsto significa que, si compras la guía mediante nuestros enlaces, podemos recibir una comisión de Hotmart. El precio que pagas es el mismo." },
+        { "heading": "Nuestra recomendación", "body": "Presentamos la guía como un recurso para personas principiantes. Los consejos publicados en esta página tienen carácter general y cada cual es responsable de aplicarlos según su situación." },
+        { "heading": "Dónde se realiza la compra", "body": "La compra se completa exclusivamente en Hotmart. Esta página no procesa pagos ni almacena datos bancarios." },
+        { "heading": "Decisión libre", "body": "No necesitas comprar nada para usar el contenido de esta página. Te invitamos a revisar la información oficial del producto antes de decidir." }
+      ]
+    }
+  }
+}

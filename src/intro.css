@@ -1,0 +1,19 @@
+/* ===== Animación de entrada ===== */
+.intro { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #f4f1e4; color: #f4f1e4; pointer-events: none; animation: intro-lift .8s cubic-bezier(.76, 0, .24, 1) .95s forwards; }
+.intro-wave { position: absolute; top: 100%; left: 0; width: 100%; height: 38px; }
+.intro-mark { display: grid; justify-items: center; gap: 12px; padding: 0 20px; text-align: center; }
+.intro-mark svg { width: 78px; height: 85px; overflow: visible; }
+.intro-stem { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw-line .55s ease-out forwards; }
+.intro-leaf { transform-box: fill-box; opacity: 0; animation: leaf-in .5s cubic-bezier(.34, 1.56, .64, 1) forwards; }
+.intro-leaf-a { transform-origin: bottom right; animation-delay: .3s; }
+.intro-leaf-b, .intro-leaf-c { transform-origin: bottom left; }
+.intro-leaf-b { animation-delay: .42s; }
+.intro-leaf-c { animation-delay: .54s; }
+.intro-word { margin: 0; font: 560 34px/1.1 var(--font-display); letter-spacing: -.03em; color: #253f2b; opacity: 0; animation: arrive .6s cubic-bezier(.16, 1, .3, 1) .4s forwards; }
+.intro-word em { font-weight: 400; color: #526d40; }
+.intro-line { width: 54px; height: 2px; border-radius: 2px; background: #c78d63; transform: scaleX(0); animation: line-grow .5s cubic-bezier(.16, 1, .3, 1) .6s forwards; }
+@keyframes intro-lift { to { transform: translateY(-118%); } }
+@keyframes leaf-in { from { opacity: 0; transform: scale(.2) rotate(-18deg); } to { opacity: 1; transform: none; } }
+
+/* La portada espera a que la cortina empiece a subir. */
+html.intro-playing :is(.hero-signature, .hero-signature svg, .hero-word > span, .hero-underline path, .hero-description, .hero-actions, .hero-landscape img) { animation-play-state: paused; }
